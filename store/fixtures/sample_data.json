@@ -1,0 +1,58 @@
+[
+  {
+    "model": "store.author",
+    "pk": 1,
+    "fields": { "name": "J.K. Rowling", "bio": "Author of Harry Potter." }
+  },
+  {
+    "model": "store.author",
+    "pk": 2,
+    "fields": { "name": "George R.R. Martin", "bio": "Author of A Song of Ice and Fire." }
+  },
+  {
+    "model": "store.category",
+    "pk": 1,
+    "fields": { "name": "Fantasy" }
+  },
+  {
+    "model": "store.category",
+    "pk": 2,
+    "fields": { "name": "Adventure" }
+  },
+  {
+    "model": "store.book",
+    "pk": 1,
+    "fields": {
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": 1,
+      "category": 1,
+      "price": "499.00",
+      "rating": 4.9,
+      "published_date": "1997-06-26"
+    }
+  },
+  {
+    "model": "store.book",
+    "pk": 2,
+    "fields": {
+      "title": "A Game of Thrones",
+      "author": 2,
+      "category": 1,
+      "price": "799.00",
+      "rating": 4.8,
+      "published_date": "1996-08-06"
+    }
+  },
+  {
+    "model": "store.book",
+    "pk": 3,
+    "fields": {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author": 1,
+      "category": 2,
+      "price": "550.00",
+      "rating": 4.7,
+      "published_date": "1998-07-02"
+    }
+  }
+]
